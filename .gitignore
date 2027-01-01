@@ -1,0 +1,8 @@
+node_modules/
+target/
+dist/
+.env*
+*.local
+test_snapshots/
+/skill/
+.secrets/
