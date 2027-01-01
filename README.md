@@ -4,6 +4,8 @@
 
 *Tope* is Spanish for "limit". Built for Stellar Hacks: Full Orbit. Testnet only, not audited.
 
+**[Try it live](https://juguitopil.github.io/tope/)**. No wallet or installation needed.
+
 ![Home page: a brass coin that does not fit through the opening of a gauge](docs/images/home.png)
 
 ## What it does
@@ -17,7 +19,7 @@ It is for teams with a contract on Stellar who want people to donate, buy or vot
 
 ## How to run
 
-You need Node 22 or later. No keys, wallet or environment variables.
+The [live version](https://juguitopil.github.io/tope/) needs nothing. To run it yourself, you need Node 22 or later. No keys, wallet or environment variables.
 
 ```bash
 npm run demo
@@ -33,6 +35,8 @@ It installs the web app and opens it at http://localhost:5173.
 4. Press **Make a link**, use the sample contract and make your own.
 
 The demo wallet is a throwaway testnet account created in your browser with free test XLM.
+
+![A link that says 5 XLM, blocked because its contract asked for 50](docs/images/blocked.png)
 
 ## Proof on testnet
 
